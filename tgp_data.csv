@@ -13700,3 +13700,75 @@ date,state,location,fuel_type,price_cpl
 2026-12-11,WA,Perth,p98,214.1
 2026-12-11,WA,Perth,prediesel,219.5
 2026-12-11,WA,Perth,ulp91,185.2
+2026-12-12,NSW,Sydney,diesel,220.5
+2026-12-12,NSW,Sydney,e10,186.6
+2026-12-12,NSW,Sydney,p95,202.6
+2026-12-12,NSW,Sydney,p98,210.4
+2026-12-12,NSW,Sydney,prediesel,222.7
+2026-12-12,NSW,Sydney,ulp91,186.6
+2026-12-12,NT,Darwin,diesel,218.5
+2026-12-12,NT,Darwin,p95,202.3
+2026-12-12,NT,Darwin,prediesel,220.7
+2026-12-12,NT,Darwin,ulp91,189.8
+2026-12-12,QLD,Brisbane,b5,225.6
+2026-12-12,QLD,Brisbane,diesel,221.6
+2026-12-12,QLD,Brisbane,e10,182.1
+2026-12-12,QLD,Brisbane,p95,200.0
+2026-12-12,QLD,Brisbane,p98,214.6
+2026-12-12,QLD,Brisbane,prediesel,223.8
+2026-12-12,QLD,Brisbane,ulp91,185.8
+2026-12-12,QLD,Cairns,diesel,220.4
+2026-12-12,QLD,Cairns,e10,196.1
+2026-12-12,QLD,Cairns,p95,202.8
+2026-12-12,QLD,Cairns,prediesel,222.6
+2026-12-12,QLD,Cairns,ulp91,191.9
+2026-12-12,QLD,Gladstone,diesel,219.3
+2026-12-12,QLD,Gladstone,e10,191.4
+2026-12-12,QLD,Gladstone,p95,196.5
+2026-12-12,QLD,Gladstone,prediesel,221.5
+2026-12-12,QLD,Gladstone,ulp91,193.3
+2026-12-12,QLD,Mackay,diesel,222.1
+2026-12-12,QLD,Mackay,e10,194.0
+2026-12-12,QLD,Mackay,p95,197.8
+2026-12-12,QLD,Mackay,p98,201.2
+2026-12-12,QLD,Mackay,prediesel,224.3
+2026-12-12,QLD,Mackay,ulp91,193.0
+2026-12-12,QLD,Port Alma,diesel,219.3
+2026-12-12,QLD,Townsville,diesel,222.3
+2026-12-12,QLD,Townsville,e10,194.2
+2026-12-12,QLD,Townsville,p95,207.0
+2026-12-12,QLD,Townsville,p98,226.2
+2026-12-12,QLD,Townsville,prediesel,224.5
+2026-12-12,QLD,Townsville,ulp91,193.1
+2026-12-12,SA,Adelaide,diesel,214.8
+2026-12-12,SA,Adelaide,e10,178.9
+2026-12-12,SA,Adelaide,p95,193.9
+2026-12-12,SA,Adelaide,p98,209.8
+2026-12-12,SA,Adelaide,prediesel,217.0
+2026-12-12,SA,Adelaide,ulp91,183.0
+2026-12-12,TAS,Bell Bay,diesel,230.9
+2026-12-12,TAS,Bell Bay,e10,196.5
+2026-12-12,TAS,Bell Bay,p95,203.8
+2026-12-12,TAS,Bell Bay,p98,206.0
+2026-12-12,TAS,Bell Bay,prediesel,233.1
+2026-12-12,TAS,Bell Bay,ulp91,194.6
+2026-12-12,VIC,Hastings,diesel,219.8
+2026-12-12,VIC,Hastings,e10,189.5
+2026-12-12,VIC,Hastings,p95,203.6
+2026-12-12,VIC,Hastings,p98,209.5
+2026-12-12,VIC,Hastings,prediesel,221.9
+2026-12-12,VIC,Hastings,ulp91,190.3
+2026-12-12,VIC,Yarraville,diesel,221.7
+2026-12-12,VIC,Yarraville,e10,187.7
+2026-12-12,VIC,Yarraville,p95,204.2
+2026-12-12,VIC,Yarraville,p98,210.6
+2026-12-12,VIC,Yarraville,prediesel,223.9
+2026-12-12,VIC,Yarraville,ulp91,189.5
+2026-12-12,WA,Broome,diesel,227.8
+2026-12-12,WA,Broome,p95,234.0
+2026-12-12,WA,Broome,ulp91,222.3
+2026-12-12,WA,Perth,diesel,215.7
+2026-12-12,WA,Perth,p95,198.3
+2026-12-12,WA,Perth,p98,214.7
+2026-12-12,WA,Perth,prediesel,217.9
+2026-12-12,WA,Perth,ulp91,185.7
